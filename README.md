@@ -39,7 +39,7 @@ tic-tac-toe/
 1. Download or clone the repository
 
 ```bash id="9wzb2y"
-git clone https://github.com/your-username/tic-tac-toe.git
+git clone https://github.com/naifsheikh0808-collab/tic-tac-toe.git
 ```
 
 2. Open the project folder
